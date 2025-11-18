@@ -1,0 +1,33 @@
+Algorithm CountSentence
+
+    lengthCounter := 0   // Count characters
+    wordCounter := 0     // Count words
+    vowelCounter := 0    // Count vowels
+
+    Read character
+
+    WHILE character ≠ '.' DO
+        lengthCounter := lengthCounter + 1
+
+        IF character = 'a' OR character = 'e' OR character = 'i' OR
+           character = 'o' OR character = 'u' OR
+           character = 'A' OR character = 'E' OR character = 'I' OR
+           character = 'O' OR character = 'U' THEN
+            vowelCounter := vowelCounter + 1
+        END_IF
+
+        IF character = ' ' THEN
+            wordCounter := wordCounter + 1
+        END_IF
+
+        Read character
+    END_WHILE
+
+    wordCounter := wordCounter + 1  // Account for the last word
+    lengthCounter := lengthCounter + 1 
+
+    Write "Length: ", lengthCounter
+    Write "Words: ", wordCounter
+    Write "Vowels: ", vowelCounter
+
+EndAlgorithm
